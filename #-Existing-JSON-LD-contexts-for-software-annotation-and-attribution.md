@@ -29,3 +29,5 @@ The npm dcat package [dcat](https://github.com/scienceai/dcat) allows publicatio
 The npm package management system has a [discussion](https://github.com/digitalbazaar/jsonld.js/issues/39) on making a JSON-LD context for their package.json.
 
 The "Python Packaging Authority" has created a [issue](https://github.com/pypa/interoperability-peps/issues/31) in their interoperability-peps github repository to define a JSON-LD for the [PEP 0426](https://www.python.org/dev/peps/pep-0426/#metadata-format) python package metadata format.  This issue has an extended discussion about python dependencies and logs captured by pip using a JSON-LD vocabulary. There is a draft python standard [pep-XXX-linked-data-json-ld-rdf-rdfa.rst](https://github.com/westurner/interoperability-peps/blob/linkeddata/unpublished/linkeddata/pep-XXX-linked-data-json-ld-rdf-rdfa.rst).
+
+[Code for America](https://github.com/codeforamerica/cfapi) API has an [issue](https://github.com/codeforamerica/cfapi/issues/118) for extending their civil json schema to JSON-LD and include Hydra Core Vocabulary. 
