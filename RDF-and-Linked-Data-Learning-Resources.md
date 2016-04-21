@@ -26,7 +26,7 @@ Tim Berners-Lee published a [technical note](http://www.w3.org/DesignIssues/Link
 Data that adopts some of these principles is referred to as *"Five Star"* linked data. The [W3C](http://www.w3.org/standards/semanticweb/data) continues to create [recommendations](http://www.w3.org/standards/techs/linkeddata#w3c_all) to facilitate the linked data vision. The [BBC](http://www.bbc.co.uk/blogs/radiolabs/s5/linked-data/s5.html) has a nice introduction to linked data principles.
 
 ### Query of Remote Linked Data
-The W3C also provides a specification for query language for RDF data called [SPARQL](https://www.w3.org/TR/sparql11-overview/) that facilitates the searching for triples and the construction of new subgraphs based on particular patterns. 
+The W3C also provides a specification of a query language for RDF data called [SPARQL](https://www.w3.org/TR/sparql11-overview/) that facilitates the searching for triples and the construction of new subgraphs based on particular patterns. 
 
 IBM Developer works has a tutorial, [Data integration at scale: Query RDF data with SPARQL](http://www.ibm.com/developerworks/library/wa-data-integration-at-scale_sparql/index.html) that provide concrete example using the sparql command line tool from the [Apache Jena](https://jena.apache.org/) project.
 
