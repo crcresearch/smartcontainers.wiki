@@ -5,6 +5,8 @@ The hackers4peace has a nice repository called ["rdf-for-object-oriented-heads"]
 * http://linkeddatabook.com/book
 * http://patterns.dataincubator.org/book/
 
+A nice [visualization](http://lod-cloud.net/) of the linked data "cloud" is available from <http://linkeddata.org/>.
+
 
 ### RDF
 The Resource Description Framework (RDF) is a framework for representing and linking data within the World Wide Web infrastructure [RDF1.1](http://www.w3.org/TR/rdf11-primer/), and is a graph-based data model, where the core structure of the abstract syntax is a set of triples, each consisting of a subject, a predicate and an object. The idea is that we want relationship identifiers that form a "Knowledge Graph" and represent things not strings.
@@ -49,7 +51,9 @@ The fact that [Anyone can say Anything about Anything](http://www.w3.org/TR/2002
 This design choice for RDF is both a blessing and a curse since RDF makes it difficult to validate data correctness. There are ongoing W3C efforts to build some constraint checking into the RDF framework to facilitate data correctness. One group is the [RDF Data Shapes Working Group](https://www.w3.org/2014/data-shapes/wiki/Main_Page).
 
 ### Follow your nose
-So one key consequence of the "Linked Data Principles" is that "When someone looks up a URI, provide useful information" is to provide the ability for machine agents to gain context about a particular resource. One useful mechanism for providing additional links is the rdfs:seeAlso property that can link to additional RDF documents. For a nice discussion, see the [Linked Data Patterns book](http://patterns.dataincubator.org/book/follow-your-nose.html)
+So one key consequence of the "Linked Data Principles" is that "When someone looks up a URI, provide useful information" is to provide the ability for machine agents to gain context about a particular resource. One useful mechanism for providing additional links is the rdfs:seeAlso property that can link to additional RDF documents. For a nice discussion, see the [Linked Data Patterns book.](http://patterns.dataincubator.org/book/follow-your-nose.html)
+
+In general it is useful to use existing vocabulary resources such as [Schema.org](https://schema.org/) since JSON-LD embedded in HTML is "crawled" by google. It is also useful to link to [dbpedia](http://wiki.dbpedia.org/) and [wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page) resources.
 
 ### Five Star Linked Vocabularies
 Since ontologies and vocabularies are themselves linked data, we should apply the 5 star linked data principles. There are some additional concerns [outlined](http://semantic-web-journal.net/blog/encouraging-five-star-linked-data-vocabulary-use) in a Semantic Web journal blog post. The five stars of Vocabularies are:
